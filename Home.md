@@ -1,9 +1,15 @@
-98五笔字型入门教程
+#98五笔字型入门教程
 
-一：[什么是五笔字型](https://github.com/yanhuacuo/98wubi-tables/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E4%BA%94%E7%AC%94%E5%AD%97%E5%9E%8B%EF%BC%9F)
+## 入门
+
+1. [什么是五笔字型](https://github.com/yanhuacuo/98wubi-tables/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E4%BA%94%E7%AC%94%E5%AD%97%E5%9E%8B%EF%BC%9F)
 
 
-二：[汉字的分类](https://github.com/yanhuacuo/98wubi-tables/wiki/%E6%B1%89%E5%AD%97%E7%9A%84%E5%88%86%E7%B1%BB)
+2. [汉字的分类](https://github.com/yanhuacuo/98wubi-tables/wiki/%E6%B1%89%E5%AD%97%E7%9A%84%E5%88%86%E7%B1%BB)
 
 
-三：[例字举要](https://github.com/yanhuacuo/98wubi-tables/wiki/%E4%BE%8B%E5%AD%97%E4%B8%BE%E8%A6%81)
+3. [例字举要](https://github.com/yanhuacuo/98wubi-tables/wiki/%E4%BE%8B%E5%AD%97%E4%B8%BE%E8%A6%81)
+
+
+## 练习
+
