@@ -18,3 +18,5 @@
 1. [脱离候选框](https://github.com/yanhuacuo/98wubi-tables/wiki/%E8%84%B1%E7%A6%BB%E5%80%99%E9%80%89%E6%A1%86)
 
 2. [认识码表](https://github.com/yanhuacuo/98wubi-tables/wiki/%E7%A0%81%E8%A1%A8%E5%88%86%E7%B1%BB)
+
+3. [初识中州韵](https://github.com/yanhuacuo/98wubi-tables/wiki/%E5%88%9D%E8%AF%86%E4%B8%AD%E5%B7%9E%E9%9F%B5)
