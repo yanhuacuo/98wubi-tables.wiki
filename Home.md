@@ -1,1 +1,2 @@
-Welcome to the 98wubi-tables wiki!
+98五笔字型入门教程
+从右侧列表，开始阅读。
