@@ -13,5 +13,9 @@
 
 4. [打字练习](https://github.com/yanhuacuo/98wubi-tables/wiki/%E6%89%93%E5%AD%97%E7%BB%83%E4%B9%A0)
 
+## 进阶
+
+1. [脱离候选框](https://github.com/yanhuacuo/98wubi-tables/wiki/%E8%84%B1%E7%A6%BB%E5%80%99%E9%80%89%E6%A1%86)
+
 
 
