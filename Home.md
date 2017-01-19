@@ -11,5 +11,7 @@
 3. [例字举要](https://github.com/yanhuacuo/98wubi-tables/wiki/%E4%BE%8B%E5%AD%97%E4%B8%BE%E8%A6%81)
 
 
-## 练习
+4. [打字练习](https://github.com/yanhuacuo/98wubi-tables/wiki/%E6%89%93%E5%AD%97%E7%BB%83%E4%B9%A0)
+
+
 
