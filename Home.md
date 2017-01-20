@@ -25,7 +25,6 @@
 
 3. [初识中州韵](https://github.com/yanhuacuo/98wubi-tables/wiki/%E5%88%9D%E8%AF%86%E4%B8%AD%E5%B7%9E%E9%9F%B5)
 
-`````
 
 ## 不同的系统平台
 
