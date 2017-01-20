@@ -26,3 +26,22 @@
 3. [初识中州韵](https://github.com/yanhuacuo/98wubi-tables/wiki/%E5%88%9D%E8%AF%86%E4%B8%AD%E5%B7%9E%E9%9F%B5)
 
 `````
+
+## 不同的系统平台
+
+1. [MacOS系统上的98五笔](https://github.com/yanhuacuo/98wubi-tables/wiki/MacOS%E4%B8%8A%E4%BD%BF%E7%94%A898%E4%BA%94%E7%AC%94)
+
+
+## 待续
+
+````````
+
+2. [Android系统上的98五笔]
+
+3. [Win10上的98五笔]
+
+4. [Linux上的98五笔]
+
+5. [iOS上的98五笔]
+
+````````
