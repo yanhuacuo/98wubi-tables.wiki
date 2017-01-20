@@ -51,3 +51,24 @@
 * ![反查2](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/%E5%8F%8D%E6%9F%A52.png)
 
 ### 鼠须管输入法自定义
+
+1. 下载「最新内核鼠须管」
+
+![下载](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/squirrel/0.png)
+2. 解压取包
+
+![解压取包](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/squirrel/1_%E8%A7%A3%E5%8E%8B%E5%8F%96%E5%8C%85.png)
+
+3. 放入系统输入源
+
+![放入系统输入源](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/squirrel/2_%E6%89%93%E5%BC%80%E6%96%87%E4%BB%B6%E5%A4%B9.png)
+
+![放入系统输入源](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/squirrel/3_%E6%94%BE%E5%85%A5.png)
+
+4. 添加鼠须管
+![放入系统输入源](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/squirrel/4_%E6%B7%BB%E5%8A%A0%E9%BC%A0%E9%A1%BB%E7%AE%A1.png)
+
+5. 收工
+![收工](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/squirrel/5_%E6%94%B6%E5%B7%A5.png)
+
+![收工](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/squirrel/6_%E9%A2%9C%E5%80%BC.png)
