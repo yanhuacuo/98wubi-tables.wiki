@@ -48,6 +48,6 @@
 * 清歌的「反查词库」，是一个「单行单义」词库，这是「反查」的性质决定的。你可以使用「98版单字全码_GB18030_27533.txt」替换之。
 
 * ![反查1](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/%E5%8F%8D%E6%9F%A51.png)
-* ![反查2](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/%E5%8F%8D%E6%9F%A51.png)
+* ![反查2](https://raw.githubusercontent.com/yanhuacuo/98wubi-tables/master/wiki-pic/%E5%8F%8D%E6%9F%A52.png)
 
 ### 鼠须管输入法自定义
