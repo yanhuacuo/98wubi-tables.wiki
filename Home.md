@@ -31,7 +31,7 @@
 1. [MacOS系统上的98五笔](https://github.com/yanhuacuo/98wubi-tables/wiki/MacOS%E4%B8%8A%E4%BD%BF%E7%94%A898%E4%BA%94%E7%AC%94)
 
 
-## 待续
+## 98五笔资源库中已有介绍，以后有空再搬过来
 
 ````````
 
