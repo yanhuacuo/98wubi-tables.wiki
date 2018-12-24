@@ -1,1 +1,1 @@
-* [98五笔资源库](http://yanhuacuo.ys168.com/)
+* [98五笔资源库](http://98wb.ys168.com/)
